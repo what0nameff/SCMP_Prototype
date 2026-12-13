@@ -1,0 +1,26 @@
+{
+  "version": "2026-12-11",
+  "archive_records": 4403,
+  "globe_records": 4298,
+  "issuing_region_counts": {
+    "Abkhazia": 245,
+    "Hong Kong": 198,
+    "France": 296,
+    "Canada": 331,
+    "Australia": 357,
+    "Japan": 130,
+    "Netherlands": 126,
+    "Switzerland": 129,
+    "Singapore": 113,
+    "Mexico": 119,
+    "India": 341,
+    "South Korea": 128,
+    "United Kingdom": 391,
+    "United States": 366,
+    "China": 388,
+    "Italy": 258,
+    "Spain": 148,
+    "Brazil": 339
+  },
+  "index_sha256": "5880f8b6b712f3045381fcda30edbbad7cd02e998182bf53219bd7db9b718420"
+}
